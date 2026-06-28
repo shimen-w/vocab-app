@@ -1,0 +1,19 @@
+{
+  "appId": "com.shimen.vocab",
+  "appName": "专升本词汇",
+  "webDir": "app",
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": []
+  },
+  "android": {
+    "buildOptions": {
+      "keystorePath": "",
+      "keystorePassword": "",
+      "keystoreAlias": "",
+      "keystoreAliasPassword": "",
+      "releaseType": "AAB"
+    },
+    "allowMixedContent": true
+  }
+}

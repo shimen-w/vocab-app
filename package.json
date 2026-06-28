@@ -1,0 +1,21 @@
+{
+  "name": "vocab-app",
+  "version": "1.0.0",
+  "description": "专升本英语词汇记忆APP - 安徽专升本词汇学习工具",
+  "main": "index.js",
+  "scripts": {
+    "sync": "npx cap sync",
+    "open:android": "npx cap open android",
+    "build:android": "npx cap sync android && cd android && ./gradlew assembleDebug",
+    "build:release": "npx cap sync android && cd android && ./gradlew assembleRelease"
+  },
+  "keywords": ["vocab", "english", "capacitor", "android"],
+  "author": "shimen-w",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^8.4.1",
+    "@capacitor/cli": "^8.4.1",
+    "@capacitor/core": "^8.4.1"
+  }
+}
